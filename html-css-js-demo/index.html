@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Portfolio | John Watson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <span class="logo__icon"><i class="fa-solid fa-layer-group"></i></span>
+        <span class="logo__text">UI Portfolio</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li class="nav__item--dropdown">
+            <a href="#blog" class="nav__link">Blog <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="#">Blog Grid</a></li>
+              <li><a href="#">Blog Single</a></li>
+            </ul>
+          </li>
+          <li class="nav__item--dropdown">
+            <a href="#pages" class="nav__link">Pages <i class="fa-solid fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#contact" class="btn btn--teal btn--sm">Hire Me</a>
+        <button class="icon-btn" id="searchBtn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search overlay -->
+    <div class="search-bar" id="searchBar">
+      <div class="container">
+        <input type="search" placeholder="Search here..." id="searchInput" />
+        <button class="icon-btn" id="searchClose" aria-label="Close search">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__bg"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__greeting">Hi, I'm Choondo Kim</p>
+          <h1 class="hero__title">AX FDE </h1>
+          <p class="hero__desc">
+            lead enterprise AI transformation, advising executives on AI strategy, operating model redesign, and large-scale excution. 
+            my focus include building FDE capabilities, and enterprise ontologies to translate AI to measurable business value
+          </p>
+          <div class="hero__btns">
+            <a href="#contact" class="btn btn--teal">Hire Me</a>
+            <a href="#portfolio" class="btn btn--outline">My Portfolio</a>
+          </div>
+        </div>
+        <div class="hero__image">
+          <img
+            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&h=800&fit=crop&crop=faces"
+            alt="John Watson"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Biography -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div class="about__image">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=650&fit=crop&crop=faces"
+            alt="John Watson portrait"
+            class="about__portrait"
+          />
+        </div>
+        <div class="about__content">
+          <p class="section-label">My Biography</p>
+          <h2 class="about__heading">A Lead AX FDE &amp; Enterprise Ontology Architect Based In KR</h2>
+          <p class="about__text">
+            I love turning enterprise AI strategy into real-world outcomes through forward deployment and enterprise ontology and have been working on my portfolio since 2003. Contact me and we will discuss about your projects!
+          </p>
+          <div class="about__info">
+            <div class="about__info-item">
+              <span class="about__info-label">Name:</span>
+              <span>C.D Kim</span>
+            </div>
+            <div class="about__info-item">
+              <span class="about__info-label">From:</span>
+              <span>Seoul, Korea</span>
+            </div>
+            <div class="about__info-item">
+              <span class="about__info-label">Email:</span>
+              <span>zbizbiz@korea.ac.kr</span>
+            </div>
+            <div class="about__info-item">
+              <span class="about__info-label">Phone:</span>
+              <span>+82 10 9043 2222</span>
+            </div>
+          </div>
+          <div class="about__social">
+            <span>Follow me on</span>
+            <a href="#" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+          <div class="about__btns">
+            <a href="#contact" class="btn btn--teal">Hire Me</a>
+            <a href="#" class="btn btn--lime" download>Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <p class="section-label section-label--center">What I Do For You</p>
+        <h2 class="section-title">Services</h2>
+        <div class="services__layout">
+          <div class="services__grid">
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <h3>Web Development</h3>
+              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-pen-ruler"></i></div>
+              <h3>Design Trends</h3>
+              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-mobile-screen"></i></div>
+              <h3>Research &amp; Analysis</h3>
+              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-headset"></i></div>
+              <h3>Customer Support</h3>
+              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-tablet-screen-button"></i></div>
+              <h3>Responsive Design</h3>
+              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-layer-group"></i></div>
+              <h3>PSDs to HTML</h3>
+              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+            </article>
+          </div>
+          <div class="services__image">
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=500&h=700&fit=crop&crop=faces"
+              alt="John Watson"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat">
+          <span class="stat__number" data-target="1350">0</span>
+          <span class="stat__label">Finished Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-target="2250">0</span>
+          <span class="stat__label">Working Hours</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-target="1146">0</span>
+          <span class="stat__label">Online Support</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number" data-target="2703">0</span>
+          <span class="stat__label">Happy Customers</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <h2 class="section-title">My Success Work</h2>
+        <div class="portfolio__grid">
+          <a href="#" class="portfolio__item">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=400&fit=crop" alt="Project 1" />
+          </a>
+          <a href="#" class="portfolio__item">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=600&h=400&fit=crop" alt="Project 2" />
+          </a>
+          <a href="#" class="portfolio__item">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Project 3" />
+          </a>
+          <a href="#" class="portfolio__item">
+            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600&h=400&fit=crop" alt="Project 4" />
+          </a>
+          <a href="#" class="portfolio__item">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&h=400&fit=crop" alt="Project 5" />
+          </a>
+          <a href="#" class="portfolio__item">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop" alt="Project 6" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients -->
+    <section class="clients" id="blog">
+      <div class="container clients__row">
+        <div class="client-logo">
+          <i class="fa-solid fa-spa"></i>
+          <span>Massage &amp; Spa</span>
+        </div>
+        <div class="client-logo">
+          <i class="fa-solid fa-leaf"></i>
+          <span>Natural</span>
+        </div>
+        <div class="client-logo">
+          <i class="fa-solid fa-utensils"></i>
+          <span>Butchery</span>
+        </div>
+        <div class="client-logo">
+          <i class="fa-solid fa-building"></i>
+          <span>Estate</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="footer__top">
+      <div class="container">
+        <a href="#home" class="logo logo--center">
+          <span class="logo__icon"><i class="fa-solid fa-layer-group"></i></span>
+          <span class="logo__text">UI Portfolio</span>
+        </a>
+        <div class="footer__contact">
+          <div class="footer__contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+12 345 678 900</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@example.com</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>208 Avenue Street, UK 4578</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2022 UI Portfolio. All Rights Reserved | Design by W3Layouts</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Google Plus"><i class="fa-brands fa-google-plus-g"></i></a>
+          <a href="#" aria-label="Vimeo"><i class="fa-brands fa-vimeo-v"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
